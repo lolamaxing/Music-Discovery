@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<p class="purpose">
+  Purpose: This website helps users discover new music genres
+  while learning about global cultures through sound.
+</p>
+<html>
+<head>
+  <title>Music Discovery</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+  </nav>
+
+<body>
+
+  <h1> Music Discovery</h1>
+  <p>Explore new music genres from around the world.</p>
+
+  <input type="text" id="search" placeholder="Search genres...">
+  <div id="moods">
+    <button onclick="filterMood('all')">All</button>
+    <button onclick="filterMood('chill')">Chill</button>
+    <button onclick="filterMood('hype')">Hype</button>
+    <button onclick="filterMood('sad')">Sad</button>
+  </div>
+
+
+  <div id="genres">
+
+    <<div class="genre" data-mood="all chill hype sad">
+        <h3>Hip-Hop</h3>
+      <p>Rhythmic beats and lyrical storytelling.</p>
+      <img src="https://images.pexels.com/photos/11063352/pexels-photo-11063352.jpeg" width="100%">
+
+
+        <p><strong>Recommended Artists:</strong></p>
+        <ul>
+          <li>Kendrick Lamar</li>
+          <li>Drake</li>
+          <li>J. Cole</li>
+          <iframe 
+            src="https://open.spotify.com/embed/playlist/37i9dQZF1EQnqst5TRi17F?utm_source=generator"
+            width="100%"
+            height="80"
+            frameborder="0"
+            allow="encrypted-media">
+          </iframe>
+        </ul>
+
+        <a href="https://open.spotify.com" target="_blank">Listen</a>
+      </div>
+
+    <div class="genre" data-mood= "chill sad">
+        <h3>Jazz</h3>
+      <p>Smooth, expressive, and improvisational.</p>
+      <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4" width="100%">
+      
+      <p><strong>Recommended Artists:</strong></p>
+      <ul>
+        <li>Miles Davis</li>
+        <li>Ella Fitzgerald</li>
+        <li>John Coltrane</li>
+        <iframe 
+          src="https://open.spotify.com/embed/playlist/26Zi3qLKC9cAWDs7wbbSzc?utm_source=generator"
+          width="100%"
+          height="80"
+          frameborder="0"
+          allow="encrypted-media">
+        </iframe>
+      </ul>
+      <a href="https://open.spotify.com" target="_blank">Listen</a>
+    </div>
+      <div class="genre" data-mood= "chill sad all hype">
+          <h3>Reggaeton</h3>
+        <p>Vibrant, Rythmic, Latin vibe.</p>
+        <img src="https://images.pexels.com/photos/801863/pexels-photo-801863.jpeg" width="100%">
+
+        <p><strong>Recommended Artists:</strong></p>
+        <ul>
+          <li>Daddy Yankee</li>
+          <li>Bad Bunny</li>
+          <li>Karol G</li>
+          <iframe 
+            src="https://open.spotify.com/embed/playlist/37i9dQZF1EQmg9rwHdCwFW?utm_source=generator&theme=0"
+            width="100%"
+            height="80"
+            frameborder="0"
+            allow="encrypted-media">
+          </iframe>
+        </ul>
+        <a href="https://open.spotify.com" target="_blank">Listen</a>
+      </div>
+
+    <div class="genre" data-mood="hype">
+      <h3>Afrobeats</h3>
+      <p>Danceable African rhythms with global influence.</p>
+      <img src="https://images.pexels.com/photos/1105666/pexels-photo-1105666.jpeg" width="100%">
+      <p><strong>Recommended Artists:</strong></p>
+      <ul>
+        <li>Wizkid</li>
+        <li>Burna Boy</li>
+        <li>Davido</li>
+        <iframe 
+          src="https://open.spotify.com/embed/playlist/37i9dQZF1EQqFPe2ux3rbj?utm_source=generator>"
+          width="100%"
+          height="80"
+          allow="encrypted-media">
+        </iframe>
+      </ul>
+      <a href="https://open.spotify.com" target="_blank">Listen</a>
+    </div>
+  <div class="genre" data-mood="chill sad">
+    <h3>R&B</h3>
+    <p>Smooth vocals and emotional storytelling.</p>
+    <img src="https://images.pexels.com/photos/35488650/pexels-photo-35488650.jpeg" width="100%">
+    <p><strong>Recommended Artists:</strong></p>
+    <ul>
+      <li>SZA</li>
+      <li>Brent Faiyaz</li>
+      <li>Frank Ocean</li>
+      <iframe 
+      src="https://open.spotify.com/embed/playlist/37i9dQZF1DX4SBhb3fqCJd"
+      width="100%"
+      height="80"
+      frameborder="0"
+      allow="encrypted-media">
+    </iframe>
+    </ul>
+    <a href="https://open.spotify.com" target="_blank">Listen</a>
+  </div>
+      <div class="genre" data-mood= "chill sad all hype">
+          <h3>J-Pop</h3>
+        <p>Japanese pop mixing, vibrant, colorful sounds.</p>
+        <img src="https://images.pexels.com/photos/1440476/pexels-photo-1440476.jpeg" width="100%">
+
+        <p><strong>Recommended Artists:</strong></p>
+        <ul>
+          <li>Fujii Kaze</li>
+          <li>YOASOBI</li>
+          <li>Ado</li>
+          <iframe 
+            src="https://open.spotify.com/embed/playlist/37i9dQZF1DXdbRLJPSmnyq?utm_source=generator"
+            width="100%"
+            height="80"
+            frameborder="0"
+            allow="encrypted-media">
+          </iframe>
+        </ul>
+        <a href="https://open.spotify.com" target="_blank">Listen</a>
+      </div>
+    <div class="genre" data-mood="all hype chill sad">
+      <h3>K-Pop</h3>
+      <p>Korean pop mixing dance, visuals, and sound.</p>
+      <img src="https://images.pexels.com/photos/1587927/pexels-photo-1587927.jpeg"width="100%">
+      <p><strong>Recommended Artists:</strong></p>
+      <ul>
+          <li>STRAYKIDS</li>
+          <li>BLACKPINK</li>
+          <li>TWICE</li>
+          <iframe 
+          src="https://open.spotify.com/embed/playlist/3Ir5YWemOTGRRfXgROrsDV?utm_source=generator&theme=0>"
+          width="100%"
+          height="80"
+          frameborder="0"
+          allow="encrypted-media">
+        </iframe>
+      </ul>
+      <a href="https://open.spotify.com" target="_blank">Listen</a>
+    </div>
+  </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
